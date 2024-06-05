@@ -1,1 +1,100 @@
-a
+Olá! nesta guia vamos esclarecer as telas exibindo seus respectivos códigos utilizados e a tela desenvolvida no Flutter.
+
+Caso alguma dúvida, conheça mais na Wiki [Protótipo Imagens](https://github.com/LehLapa/ProjetoMobile2/wiki/Protótipo-Imagens)!
+
+# Tela Inicial
+
+## Tela Desenvolvida
+![image inicial](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/7f361eba-c8c9-41bd-8cb8-b52cf5a52ab6)
+
+## Códigos Inicial 
+Primeiramente, criamos um projeto tipo empty e esse será o código inicial para os elementos existirem na tela. A seguir, também definimos o nome da nossa tela, a cor do background do projeto e a logo do jogo Blast Corps.
+
+     ` void main() {
+      runApp(const MyApp());
+      }
+
+     class MyApp extends StatelessWidget {
+     const MyApp({Key? key}) : super(key: key);
+
+     @override
+     Widget build(BuildContext context) {
+       return MaterialApp(
+         home: Builder(
+           builder: (context) => Scaffold(
+             appBar: AppBar(
+               title: const Text('Blast Corps'),
+               backgroundColor: const Color(0xffffae42),
+               centerTitle: true,
+             ),
+             backgroundColor: const Color(0xff252525),
+             body: Center(
+               child: Column(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: <Widget>[
+                     Image.network(
+                         'https://www.raregamer.co.uk/staf/bclogo_final2.jpg',
+                     width: 300,
+                     height: 150,
+                     ),
+                     const SizedBox(
+                         height: 60,
+                     ), `
+
+## Códigos Botões
+Nesse momento, utilizamos os botões ElevatedButton, que irá conter sua cor, estilo e tamanho definido. Ao clicar, ele irá executar a função de levar o examinador a tela definida no botão.
+
+### Definindo estilo do botão 
+      ` ElevatedButton(
+           style: ElevatedButton.styleFrom(
+           primary: const Color(0xffffae42),
+           fixedSize: const Size(160, 60),
+           ),`
+### Definindo a ação do botão
+Em questão, o código a seguir está definindo o botão "História", que irá redirigir o examinador a Tela - História. Todos os botões: Personagens, Fases e Veículos, seguem o mesmo raciocínio.
+
+    ` onPressed: () {
+         Navigator.push(
+             context,
+             MaterialPageRoute(
+                 builder: (context) => const HistoriaTela(),
+             ),
+         );
+      },
+      child: const Text('História'), `
+
+# Tela - História
+
+## Tela Desenvolvida
+## Códigos
+
+# Tela - Personagem 
+
+## Tela Desenvolvida
+## Códigos
+
+# Tela - Fases
+
+## Tela Desenvolvida
+## Códigos
+
+# Tela - Veículos 
+
+## Tela Desenvolvida
+## Códigos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
