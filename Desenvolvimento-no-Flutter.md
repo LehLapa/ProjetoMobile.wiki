@@ -100,11 +100,17 @@ A premissa do código em si é simples, ele usa apenas uma constante de texto de
 # Tela - Fases
 
 ## Tela Desenvolvida
+![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/eaf28b54-3657-4407-8eba-3f55a692f89b)
+
 ## Códigos
 
 # Tela - Veículos 
 
 ## Tela Desenvolvida
+Durante o jogo, muitos veículos são apresentados e controlados para seguir o enredo principal. Em nosso aplicativo, exibimos uma explicação breve sobre suas funções e operadores, que em sua maioria não são especificados no jogo, por apenas 1 personagem humanoide.
+
+![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/69292e28-8e18-42c7-8f3a-47d9cc8f7f43)
+
 ## Códigos
 
 
