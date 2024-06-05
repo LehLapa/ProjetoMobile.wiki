@@ -101,7 +101,92 @@ Na guia Personagens, é possível notar as explicações sobre o personagem, sua
 ![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/563d8dae-059a-4ea9-8081-964319832ca4)
 
 ## Códigos
+Em primeiro plano, o código define a parte superior da tela com o Título "Personagens", cores, background e a funcionalidade do Botão ElevatedButton.
 
+    ` class PersonagensTela extends StatelessWidget {
+         const PersonagensTela({Key? key}) : super(key: key);
+
+         @override
+         Widget build(BuildContext context) {
+            return Scaffold(
+              appBar: AppBar(
+                title: const Text('Personagens'),
+                backgroundColor: const Color(0xffff9200),
+                centerTitle: true,
+                leading: IconButton(
+                   icon: const Icon(Icons.arrow_back),
+                   onPressed: () {
+                       Navigator.pop(context);
+                   },
+                ),
+               ), `
+
+Seguindo, No primeiro Container, adicionamos o tópico "Personagens Humanóides", estilo de texto, cor e tamanho da fonte.
+
+       ` body: Container(
+           color: const Color(0xff252525),
+           padding: const EdgeInsets.all(16.0),
+           child: Column(
+               crossAxisAlignment: CrossAxisAlignment.start,
+               children: [
+                  const Text(
+                    'Personagens Humanóides',
+                  style: TextStyle(
+                     color: Colors.white,
+                     fontSize: 20,
+                     fontWeight: FontWeight.bold,
+                  ),
+                 ),
+                 const SizedBox(height: 10), `
+
+No próximo Container, foi definido o texto com a explicação do conteúdo. 
+
+       ` Container(
+           color: Colors.orange,
+           padding: const EdgeInsets.all(16.0),
+           child: const Text(
+             'Embora o foco principal do jogo esteja nos veículos, há uma equipe de suporte que inclui pilotos e engenheiros que operam esses veículos.',
+             style: TextStyle(
+               color: Colors.white,
+               fontSize: 16,
+             ),
+           ),
+        ), `
+
+Conseguinte, novamente foi definido o estilo do Tópico "Operadores", com os mesmos parâmetros do tópico "Personagens Humanóides".
+
+E por fim, foi adicionado o texto sobre o conteúdo e a imagem anexada representando o personagem jogável.
+
+      ` Container(
+          color: Colors.orange,
+          padding: const EdgeInsets.all(16.0),
+          child: Column(
+             crossAxisAlignment: CrossAxisAlignment.start,
+             children: [
+               const Text(
+                 'Os operadores dos veículos são parte da equipe de demolição da Blast Corps, responsáveis por garantir que o caminho do caminhão nuclear esteja livre de obstáculos.',
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 16,
+                  ),
+               ),
+               const SizedBox(height: 10),
+               Image.network(
+                    'https://i.ytimg.com/vi/_87LloKg-Co/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGH8gEygaMA8=&rs=AOn4CLCAEUFAlNEpi5u_CoPQtbioU4sl_w',
+                    fit: BoxFit.cover,
+               ),
+             ],
+          ),
+      ),
+      const Expanded(
+        child:
+            SizedBox()), // Adicionando um Expanded para permitir a rolagem do conteúdo
+          ],
+        ),
+      ),
+    );
+  }
+} `
 # Tela - Fases
 
 ## Tela Desenvolvida
@@ -180,7 +265,7 @@ A página se resume a uma grande child com uma propriedade de scrow, isto é, el
 >       ),
 >     );
 
-### _buidVeicleContainer()
+### Explicando: _buidVeicleContainer()
 >      Widget _buildVehicleContainer(String title, String description) {
 >        return Container(
 >          margin: EdgeInsets.only(top: 20),
