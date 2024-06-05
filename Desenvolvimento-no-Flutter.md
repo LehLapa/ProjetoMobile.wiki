@@ -74,6 +74,22 @@ Este é a tela desenvolvida no qual exibirá a história que o jogo desenvolve.
 ![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/f17c28bb-cb1c-4087-a848-b19a353f92ed)
 
 ## Códigos
+A premissa do código em si é simples, ele usa apenas uma constante de texto dentro do corpo da aplicação para apresentar o conteúdo.    
+>       body: Container(
+>         color: const Color(0xff252525),
+>         child: Center(
+>         child: Container(
+>         color: Colors.orange,
+>         padding: const EdgeInsets.all(16.0),
+>         margin: const EdgeInsets.all(16.0),
+>         child: const Text(
+>        'A premissa de "Blast Corps" é bastante direta: o jogador deve destruir obstáculos para limpar o caminho de um caminhão de transporte nuclear que está fora de controle. Se o caminhão colidir com algo, causará uma explosão nuclear. Os jogadores controlam uma equipe de veículos de demolição, cada um com habilidades únicas, para destruir edifícios, pontes e outros obstáculos que se interpõem no caminho do caminhão.',
+>         style: TextStyle(color: Colors.black),
+>       ),
+>      ),
+>     ),
+>    ),
+> 
 
 
 # Tela - Personagem 
