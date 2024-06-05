@@ -66,7 +66,10 @@ Em questão, o código a seguir está definindo o botão "História", que irá r
 # Tela - História
 
 ## Tela Desenvolvida
-Este é um protótipo de tela no qual exibirá a história que o jogo desenvolve 
+Este é a tela desenvolvida no qual exibirá a história que o jogo desenvolve. 
+
+![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/f17c28bb-cb1c-4087-a848-b19a353f92ed)
+
 ## Códigos
 
 
