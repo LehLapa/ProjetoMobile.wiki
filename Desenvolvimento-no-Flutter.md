@@ -5,6 +5,9 @@ Caso alguma dúvida, conheça mais na Wiki [Protótipo Imagens](https://github.c
 # Tela Inicial
 
 ## Tela Desenvolvida
+
+A tela menu, em uma estetética simples, apresenta a logo do jogo e botôes funcionais que reorienta para as páginas apresentadas.
+
 ![image inicial](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/7f361eba-c8c9-41bd-8cb8-b52cf5a52ab6)
 
 ## Códigos Inicial 
