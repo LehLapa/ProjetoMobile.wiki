@@ -196,6 +196,100 @@ No desenvolvimento do nosso aplicativo, priorizamos por explicar o objetivo de c
 ![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/eaf28b54-3657-4407-8eba-3f55a692f89b)
 
 ## Códigos
+Assim como nas guias anteriores, foi elaborado o nome da guia, sua respectiva cor e navegação conectada com o botão. 
+
+     ` class FasesTela extends StatelessWidget {
+         const FasesTela({Key? key}) : super(key: key);
+
+         @override
+         Widget build(BuildContext context) {
+           return Scaffold(
+              appBar: AppBar(
+                title: const Text('Fases'),
+                backgroundColor: const Color(0xffe55e05),
+                centerTitle: true,
+                leading: IconButton(
+                   icon: const Icon(Icons.arrow_back),
+                   onPressed: () {
+                      Navigator.pop(context);
+                   },
+               ),
+              ), `
+
+No Body, também foi criado um Container que definiou a cor do background e a seguir, a Children armazena também o conteúdo que foi descrito através de um molde, continuando a estrutura e alterando apenas o conteúdo.
+
+         ` body: Container(
+            color: const Color(0xff252525),
+            padding: const EdgeInsets.all(16.0),
+            child: ListView(
+               children: [
+                _buildFaseItem(
+                title: 'Fases de Treinamento',
+                description:
+                  'Essas fases introduzem os jogadores às mecânicas básicas do jogo e aos diferentes veículos de demolição.',
+               ),
+               _buildFaseItem(
+               title: 'Fases Principais',
+               description:
+                  'Essas são as fases centrais onde o objetivo é limpar o caminho para o caminhão nuclear.',
+               ),
+               _buildFaseItem(
+                title: 'Fases de Salvamento',
+                description:
+                  'Nessas fases, os jogadores devem usar suas habilidades de demolição para salvar civis presos ou em perigo.',
+               ),
+              _buildFaseItem(
+               title: 'Fases de Desafio',
+               description:
+                  'Fases adicionais desbloqueadas após completar certos objetivos, oferecendo desafios extras.',
+               ),
+               _buildFaseItem(
+               title: 'Fases de Platinum',
+               description:
+                  'Fases mais difíceis que são desbloqueadas depois de completar as fases principais com altas pontuações.',
+               ),
+           ],
+         ),
+       ),
+     );
+   } `
+
+E por fim, foi definido alguns parâmetros para personalizar a estética de fontes, tamanhos, cores, backgrounds e etc, que gostariamos de implementar no aplicativo.
+
+      ` Widget _buildFaseItem({required String title, required String description}) {
+          return Container(
+          margin: const EdgeInsets.symmetric(vertical: 8.0),
+          padding: const EdgeInsets.all(16.0),
+          decoration: BoxDecoration(
+              color: Colors.orange,
+              borderRadius: BorderRadius.circular(10.0),
+          ),
+          child: Column(
+               crossAxisAlignment: CrossAxisAlignment.start,
+               children: [
+                  Text(
+                     title,
+                     style: const TextStyle(
+                       color: Colors.white,
+                       fontSize: 18.0,
+                       fontWeight: FontWeight.bold,
+                     ),
+                  ),
+                  const SizedBox(height: 8.0),
+                  Text(
+                    description,
+                    style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 16.0,
+                    ),
+                 ),
+              ],
+           ),
+       );
+     }
+   } `
+
+
 
 # Tela - Veículos 
 
@@ -265,7 +359,7 @@ A página se resume a uma grande child com uma propriedade de scrow, isto é, el
 >       ),
 >     );
 
-### Explicando: _buidVeicleContainer()
+### _buidVeicleContainer()
 >      Widget _buildVehicleContainer(String title, String description) {
 >        return Container(
 >          margin: EdgeInsets.only(top: 20),
