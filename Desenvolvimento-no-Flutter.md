@@ -66,7 +66,9 @@ Em questão, o código a seguir está definindo o botão "História", que irá r
 # Tela - História
 
 ## Tela Desenvolvida
+Este é um protótipo de tela no qual exibirá a história que o jogo desenvolve 
 ## Códigos
+
 
 # Tela - Personagem 
 
