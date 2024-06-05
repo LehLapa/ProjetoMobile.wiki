@@ -95,11 +95,19 @@ A premissa do código em si é simples, ele usa apenas uma constante de texto de
 # Tela - Personagem 
 
 ## Tela Desenvolvida
+
+Na guia Personagens, é possível notar as explicações sobre o personagem, sua função e imagem correspondente. Durante a gameplay, existe 1 personagem controlável que consegue caminhar pelo mapa e controlar os veículos, que logo após serão também apresentados no aplicativo.
+
+![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/563d8dae-059a-4ea9-8081-964319832ca4)
+
 ## Códigos
 
 # Tela - Fases
 
 ## Tela Desenvolvida
+
+No desenvolvimento do nosso aplicativo, priorizamos por explicar o objetivo de cada fase do jogo, sendo elas: Fases de Treinamento, Fases Principais, Fases de Salvamento, Fases de Desafio e Fases de Platinum, em que todas em conjunto, contribuem para toda a gameplay.
+
 ![image](https://github.com/LehLapa/ProjetoMobile2/assets/128638269/eaf28b54-3657-4407-8eba-3f55a692f89b)
 
 ## Códigos
