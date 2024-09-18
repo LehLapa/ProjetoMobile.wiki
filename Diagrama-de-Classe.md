@@ -6,7 +6,7 @@
 
 O aplicativo se inicia no menu principal, onde estão dispostos os botões que correspondem a cada página da aplicação. Todas as telas possuem o mesmo tipo de navegação, quando selecionadas no menu principal, são abertas mostrando toda a sua descrição, além de apresentar o botão “voltar”, que quando selecionado, volta diretamente para o menu principal. 
 
-**### Classes:**
+#### **Classes:**
 
 - A classe “Personagens” armazena a descrição sobre os personagens do jogo, suas funções e imagens correspondentes a cada um deles. Todos os tópicos são encontrados em apenas uma tela e são separados por tópicos. 
 
